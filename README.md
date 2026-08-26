@@ -1,4 +1,3 @@
-# Academic-Papers
 # 📊 Determinants of Job Satisfaction in Denmark: An Empirical & Microeconometric Analysis
 
 [![Econometrics](https://img.shields.io/badge/Domain-Microeconometrics-blue.svg)](#)
