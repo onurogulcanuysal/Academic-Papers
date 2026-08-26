@@ -1,54 +1,46 @@
-# 📊 Determinants of Job Satisfaction in Denmark: An Empirical & Microeconometric Analysis
+# 📈 Quantitative Economics, Machine Learning & Empirical Research Portfolio
+**Onur Ogulcan Uysal** | MSc Economics (Empirical Economics) — Universität Osnabrück  
+📧 [onuroogulcan@gmail.com](mailto:onuroogulcan@gmail.com) | 💼 [LinkedIn Profile](https://www.linkedin.com/in/onurogulcanuysal/)
 
-[![Econometrics](https://img.shields.io/badge/Domain-Microeconometrics-blue.svg)](#)
+---
+
+## 🌟 Featured Projects
+
+### 1. 🇩🇰 Determinants of Job Satisfaction in Denmark: Microeconometric Analysis
+[![Field](https://img.shields.io/badge/Field-Microeconometrics-blue.svg)](#)
 [![Tools](https://img.shields.io/badge/Tools-Stata%20%7C%20OLS%20%7C%20Ordered%20Probit-orange.svg)](#)
 [![Dataset](https://img.shields.io/badge/Data-EQLS%202016-green.svg)](#)
 
----
-
-## 📌 Project Overview
-This empirical research investigates the structural, socio-economic, and workplace-related determinants influencing overall **job satisfaction in Denmark**. Utilizing micro-level survey data, the study explores how factors such as workplace autonomy, work-life balance, job security, and health conditions impact employee well-being in a modern welfare economy.
-
----
-
-## 🔬 Econometric Methodology & Models
-
-Because job satisfaction is measured on an ordinal scale, the analysis employs rigorous econometric specifications:
-
-1. **Ordinary Least Squares (OLS) Regression:** Serves as the foundational baseline model to evaluate continuous relationships and baseline magnitudes.
-2. **Ordered Probit Model:** The primary microeconometric model, correctly accounting for the non-linear, ordinal nature of the dependent variable (Job Satisfaction Index) and avoiding bias from arbitrary cardinality assumptions.
-3. **Robust Diagnostics & Hypothesis Testing:** Addressed multicollinearity, heteroskedasticity (robust standard errors), and goodness-of-fit evaluations.
+* **Objective:** Investigated workplace, well-being, and socio-economic determinants of job satisfaction using microdata from the European Quality of Life Survey ($N=532$).
+* **Methodology:** Estimated baseline OLS and **Ordered Probit** models with full **Marginal Effects across all 10 satisfaction tiers**. Conducted robustness and sensitivity checks (WHO-5 vs. Work Fatigue, age non-linearities, Breusch-Pagan heteroskedasticity tests).
+* **Key Finding:** Job security, work-life balance, and psychological health (WHO-5) are the dominant drivers shifting workers into the highest satisfaction categories (tiers 9–10).
+* 📄 **[Download Full Paper (PDF)](Determinants%20of%20Job%20Satisfactions%20in%20Denmark.pdf)**
 
 ---
 
-## 📂 Data & Key Variables
+### 2. 🤖 Russia-Ukraine War: Measuring Economic Uncertainty via NLP & VAR Modeling
+[![Field](https://img.shields.io/badge/Field-NLP%20%7C%20Macroeconometrics-purple.svg)](#)
+[![Tools](https://img.shields.io/badge/Tools-GBERT%20%7C%20VAR%20%7C%20IRF-red.svg)](#)
+[![Data](https://img.shields.io/badge/Data-8.4M%20Tweets%20%7C%20High--Frequency-blue.svg)](#)
 
-* **Dataset:** European Quality of Life Survey (**EQLS 2016**), Danish national subsample.
-* **Dependent Variable:** Self-reported Job Satisfaction (Ordinal Scale).
-* **Key Explanatory Variables:**
-  * **Workplace Dynamics:** Job autonomy, perceived work-life balance, physical and mental working conditions.
-  * **Economic Factors:** Household income adequacy, perceived financial/job security.
-  * **Demographics & Controls:** Age, education level, gender, household composition, health status.
-
----
-
-## 📈 Key Findings & Insights
-
-* **Autonomy & Balance Over Wage:** Workplace flexibility and perceived work-life balance demonstrate a statistically stronger marginal effect on high job satisfaction compared to pure wage increases.
-* **Health & Working Environment:** Physical working conditions and mental health support have significant negative coefficients when adverse, serving as primary detractors from job fulfillment.
-* **Institutional Context:** Denmark's flexicurity model reflects high baseline job security, shifting employee focus toward job quality and organizational trust.
+* **Objective:** Quantified real-time geopolitical uncertainty in Germany resulting from the 2022 Ukraine invasion and analyzed its causal transmission into financial markets and energy prices.
+* **Methodology:** Applied **GBERT (German Transformer LLM)** for zero-shot text classification on **8.4+ million tweets**. Developed a night/day timing identification strategy and estimated a **Vector Autoregression (VAR)** model with Impulse Response Functions (IRFs).
+* **Key Finding:** Geopolitical uncertainty acted as a significant negative supply shock—causing immediate declines in the DAX (-1%), volatility surges in the VDAX (+4%), and rising natural gas prices (+2%) alongside elevated inflation expectations.
+* 📄 **[Download Full Paper (PDF)](Russia%20vs%20Ukraine%20war;%20The%20effect%20of%20Uncertainty%20on%20German's%20Economy.pdf)**
 
 ---
 
-## 📄 Full Research Paper
-The complete academic paper, containing all regression tables, summary statistics, and literature context, is available in this repository:
-👉 **[Download / View Full PDF](Determinants%20of%20Job%20Satisfactions%20in%20Denmark.pdf)**
+## 📂 Additional Empirical & Theoretical Research
+
+| Project Title | Field & Core Methodology | Key Tools | Full Report |
+| :--- | :--- | :--- | :--- |
+| **🚗 German Automobile Industry Clustering** | Regional economic agglomeration & spillover effects in Baden-Württemberg | `R`, `OLS Regression`, `Spatial Data` | [View PDF ↗](Firms%20and%20Clustering.pdf) |
+| **🇹🇷 Gender Inequality & Economic Growth** *(Bachelor's Thesis)* | 30-year macroeconomic time-series analysis on output elasticities ($R^2=0.90, p<0.001$) | `R`, `Time-Series Econometrics` | [View PDF ↗](Impact%20of%20gender%20inequality%20on%20Turkey's%20economic%20growth.pdf) |
+| **🏛️ Revenue vs. Tax Base Fiscal Equalization** | Theoretical public finance model analyzing corporate profit taxation vs. capital levies (Pigouvian transfers) | `Public Economics`, `Game Theory` | [View PDF ↗](Revenue%20equalization%20vs.%20tax%20base%20equalization.pdf) |
 
 ---
 
-## 👤 Author
-**Onur Ogulcan Uysal**  
-*MSc Economics (Empirical Economics) — Universität Osnabrück*  
-* 📧 Email: onuroogulcan@gmail.com
-* 🔗 LinkedIn: [linkedin.com/in/onurogulcanuysal](https://www.linkedin.com/in/onurogulcanuysal/)
-* 
+## 🛠️ Technical & Methodological Competencies
+* **Econometric & Statistical Modeling:** Microeconometrics (OLS, Ordered Probit, Marginal Effects), Time-Series & Macro (VAR, IRF), Diagnostics (VIF, Breusch-Pagan, Robust Standard Errors)
+* **Programming & Tools:** R / RStudio, Stata, Python, SQL, Advanced MS Excel
+* **Machine Learning & NLP:** Transformer models (GBERT), Text-as-Data, Sentiment/Uncertainty Classification
